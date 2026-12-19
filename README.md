@@ -15,11 +15,12 @@ This repository serves as a centralized verification hub for my official credent
 
 ---
 
-## 🛠️ Core Competencies Verified
+## 🛠️ Core Competencies
 
 * **Advanced Prompt Design:** System prompts, and context window optimization.
 * **Agentic Workflows:** Designing autonomous loops, error-handling protocols, and state management using Claude.
 * **Tool Use & API Integration:** Connecting Claude to external APIs, databases, and local file editors for automated coding tasks.
+* **Agents working in GitHub work trees for increased productivity and automation
 
 ---
 

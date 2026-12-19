@@ -25,4 +25,5 @@ This repository serves as a centralized verification hub for my official credent
 
 ## 💻 Associated Projects & Code
 
-** Coming Soon
+*Built UNLCK a screentime IOS app that guides a user through progressive digital shortenings to help them reduce screentime. Available on the IOS app store.
+*F1 Data analyzing and statistical tool project for ME 273. 
